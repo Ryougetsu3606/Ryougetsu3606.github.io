@@ -23,6 +23,8 @@ Always up for chatting and collaborating on MLLMs, AI agents, robotics, and all 
 - [2026.02] One paper about [egocentric video understanding](https://arxiv.org/pdf/2604.01966v1) is accepted to **CVPR 2026**.
 - [2025.07] Start my internship in **CVML Group** @ NUS!
 
+<br />
+
 ## Education
 
 - City University of Hong Kong, Department of Computer Science
@@ -31,6 +33,8 @@ Always up for chatting and collaborating on MLLMs, AI agents, robotics, and all 
 
 - USTC, School of Gifted Young
   - B.E. in Artificial Intelligence, 2022.09 - 2026.06.
+
+<br />
  
 ## Experience
 
@@ -42,9 +46,11 @@ Always up for chatting and collaborating on MLLMs, AI agents, robotics, and all 
   - Intern at CVML Group, 2025.07 - 2026.01
   - Supervisor: [Prof. Angela Yao](https://www.comp.nus.edu.sg/~ayao/) and [Dr. Junbin Xiao](https://doc-doc.github.io/cv/).
 
+<br />
+
 ## Selected Publications
 
-**\* Co-first authors**, **† Corresponding authors**.
+\* Co-first authors, † Corresponding authors.
 
 **Ego-Grounding for Personalized Question-Answering in Egocentric Videos**
   <br>
@@ -52,8 +58,8 @@ Always up for chatting and collaborating on MLLMs, AI agents, robotics, and all 
     <br>
     *IEEE Conference on Computer Vision and Pattern Recognition (CVPR), 2026*
     <br>
-  [![PDF](https://img.shields.io/badge/PDF-Download-blue?style=flat-square)](https://arxiv.org/pdf/2604.01966v1)
-  [![Code](https://img.shields.io/badge/Code-GitHub-black?style=flat-square&logo=github)](https://github.com/Ryougetsu3606/MyEgo)
+  [📜Paper](https://arxiv.org/pdf/2604.01966v1)&ensp;
+  [💻Code](https://github.com/Ryougetsu3606/MyEgo)
   <!-- [![Project](https://img.shields.io/badge/Project-Website-green?style=flat-square)](Link_to_Page)-->
 
 **C-Vis: Targeted Self-Evolution of Vision-Language Models via Autonomous Curriculum Synthesis**
@@ -62,19 +68,32 @@ Always up for chatting and collaborating on MLLMs, AI agents, robotics, and all 
     <br>
     *Preprint, 2026*
     <br>
-  [![PDF](https://img.shields.io/badge/PDF-Download-blue?style=flat-square)](https://arxiv.org/pdf/2612.15338)
+  [📜Paper](https://arxiv.org/pdf/2612.15338)&ensp;
+   [💻Code](https://github.com/Ryougetsu3606/C-Vis)
 
+<br />
 
 ## Teaching
 
-- Teaching Assistant, Foundation of Deep Learning (AI3003), 26spring, USTC
-- Teaching Assistant, Probability Theory and Statistics (STAT200218), 25spring, USTC
-- Teaching Assistant, Stochastic Process B (01714407), 24fall, USTC
-<br /><br />
+<details>
+  <summary>Teaching Assistant in CityU</summary>
+
+  - Introduction to Computer Programming (CS1315), 26 Semester A
+</details>
+
+<details>
+  <summary>Teaching Assistant in USTC</summary>
+  
+  - Foundation of Deep Learning (AI3003), 26spring
+  - Probability Theory and Statistics (STAT200218), 25spring
+  - Stochastic Process B (01714407), 24fall
+</details>
+
+<br />
 
 ## Interest
 
-In my spare time, I enjoy playing arcade music game, especially beatmaniaIIDX now. I also play maimaiDX. Looking for partners to talk about MUG.
+In my spare time, I enjoy playing arcade music game, especially beatmaniaIIDX. I also play maimaiDX. Looking for partners to talk about MUG.
 
 I am also a fitness newbie. Recently I try my best to work out regularly.
 
