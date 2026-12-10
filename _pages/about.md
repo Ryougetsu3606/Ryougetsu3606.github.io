@@ -10,7 +10,7 @@ redirect_from:
 ---
 ## About me
 
-I am a PhD student in [Department of Computer Science](https://www.cs.cityu.edu.hk/en) at [City University of Hong Kong](https://www.cityu.edu.hk/en), where I am fortunated to be supervised by [Shuang Qiu](https://shq-ml.github.io/). My research centers on embodied intelligence and multimodel large language models (MLLMs), with a focus on (streaming) video understanding and ego-centric vision. 
+I am a PhD student in [Department of Computer Science](https://www.cs.cityu.edu.hk/en) at [City University of Hong Kong](https://www.cityu.edu.hk/en), where I am fortunated to be supervised by [Shuang Qiu](https://shq-ml.github.io/). My research centers on vision intelligence for/of embodied intelligence, with a focus on multimodel large language models (MLLMs), self-improving systems and ego-centric vision. 
 
 Previously, I earned my bachelor's degrees in Artificial Intelligence from [School of Gifted Young](https://en.scgy.ustc.edu.cn/main.htm) at [University of Science and Technology of China](https://en.ustc.edu.cn/) (USTC).
 
@@ -42,7 +42,7 @@ Always up for chatting and collaborating on MLLMs, AI agents, robotics, and all 
   - Intern at CVML Group, 2025.07 - 2026.01
   - Supervisor: [Prof. Angela Yao](https://www.comp.nus.edu.sg/~ayao/) and [Dr. Junbin Xiao](https://doc-doc.github.io/cv/).
 
-## Publications
+## Selected Publications
 
 **Ego-Grounding for Personalized Question-Answering in Egocentric Videos**
   <br>
@@ -53,6 +53,15 @@ Always up for chatting and collaborating on MLLMs, AI agents, robotics, and all 
   [![PDF](https://img.shields.io/badge/PDF-Download-blue?style=flat-square)](https://arxiv.org/pdf/2604.01966v1)
   [![Code](https://img.shields.io/badge/Code-GitHub-black?style=flat-square&logo=github)](https://github.com/Ryougetsu3606/MyEgo)
   <!-- [![Project](https://img.shields.io/badge/Project-Website-green?style=flat-square)](Link_to_Page)-->
+
+**C-Vis: Targeted Self-Evolution of Vision-Language Models via Autonomous Curriculum Synthesis**
+  <br>
+    **Shenglang Zhang**\*, Xiang Ding\*, Zhongjian Qiao, Yaoyu Chang, Junxi Huang, Linghua Zhang, Lingfeng Li, Yan Huang, Shuang Qiu,
+    <br>
+    *Preprint, 2026*
+    <br>
+  [![PDF](https://img.shields.io/badge/PDF-Download-blue?style=flat-square)](https://arxiv.org/pdf/2612.15338)
+
 
 ## Teaching
 
