@@ -44,6 +44,8 @@ Always up for chatting and collaborating on MLLMs, AI agents, robotics, and all 
 
 ## Selected Publications
 
+**\* Co-first authors**, **† Corresponding authors**.
+
 **Ego-Grounding for Personalized Question-Answering in Egocentric Videos**
   <br>
     Junbin Xiao\*, **Shenglang Zhang**\*, Pengxiang Zhu, Angela Yao
@@ -56,7 +58,7 @@ Always up for chatting and collaborating on MLLMs, AI agents, robotics, and all 
 
 **C-Vis: Targeted Self-Evolution of Vision-Language Models via Autonomous Curriculum Synthesis**
   <br>
-    **Shenglang Zhang**\*, Xiang Ding\*, Zhongjian Qiao, Yaoyu Chang, Junxi Huang, Linghua Zhang, Lingfeng Li, Yan Huang, Shuang Qiu,
+    **Shenglang Zhang**\*, Xiang Ding\*, Zhongjian Qiao, Yaoyu Chang, Junxi Huang, Linghua Zhang, Lingfeng Li, Yan Huang, Shuang Qiu†,
     <br>
     *Preprint, 2026*
     <br>
