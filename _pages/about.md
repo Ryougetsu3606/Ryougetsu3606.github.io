@@ -79,14 +79,18 @@ Always up for chatting and collaborating on MLLMs, AI agents, robotics, and all 
   <summary>Teaching Assistant in CityU</summary>
 
   - Introduction to Computer Programming (CS1315), 26 Semester A
+    
 </details>
 
 <details>
   <summary>Teaching Assistant in USTC</summary>
   
   - Foundation of Deep Learning (AI3003), 26spring
+  
   - Probability Theory and Statistics (STAT200218), 25spring
+  
   - Stochastic Process B (01714407), 24fall
+  - 
 </details>
 
 <br />
